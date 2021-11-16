@@ -2,11 +2,14 @@ Bill's Notes:
 
 Additional Installs in Docker:
 * apt-get install vim
+* apt-get install emacs
+* astroconda?
 
 Create Accounts:
 * useradd -m -s /usr/bin/tcsh <username>
 * For admin accounts: usermod -aG root <username>
 * touch .Xauthority
+* possibly update $PATH in .tcsh
 
 
 Forwarding X11 to Docker:
