@@ -9,7 +9,7 @@ Create Accounts:
 * useradd -m -s /usr/bin/tcsh <username>
 * For admin accounts: usermod -aG root <username>
 * touch .Xauthority
-* possibly update $PATH in .tcsh
+* possibly update $PATH in .tcshrc
 
 
 Forwarding X11 to Docker:
