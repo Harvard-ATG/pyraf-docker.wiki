@@ -3,10 +3,10 @@ Bill's Notes:
 Additional Installs in Docker:
 * apt-get install vim
 * apt-get install emacs
-* astroconda?
+* astroconda
 
 Create Accounts:
-* useradd -m -s /usr/bin/tcsh <username>
+* useradd -m <username>
 * For admin accounts: usermod -aG root <username>
 * touch .Xauthority
 * possibly update $PATH in .tcshrc
